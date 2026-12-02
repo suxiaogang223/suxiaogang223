@@ -25,14 +25,14 @@
 
 ### `**` 🕒 Recent Logs `(*Messages*)`
 <!--START_SECTION:recent_activity-->
+- 🔀 PR Merged: [branch-4.1: fix(regression) Move unstable cross-cloud storage suites to p2](https://github.com/apache/doris/pull/71020) in `apache/doris` (2026-12-01)
+- 🔀 PR Merged: [fix(fe) Honor scan limits in external SQL block rules](https://github.com/apache/doris/pull/71150) in `apache/doris` (2026-12-01)
 - 🔀 PR Merged: [test(regression) Make external P2 fixtures portable](https://github.com/apache/doris/pull/70951) in `apache/doris` (2026-11-30)
 - 🔀 PR Merged: [branch-4.1: fix(jdbc) Fix PostgreSQL array dimensions without values](https://github.com/apache/doris/pull/71025) in `apache/doris` (2026-11-30)
 - 🔀 PR Merged: [branch-4.2: fix(jdbc) Fix PostgreSQL array dimensions without values](https://github.com/apache/doris/pull/71026) in `apache/doris` (2026-11-26)
 - 🔀 PR Merged: [branch-4.2: improvement(fe) Upgrade Paimon to 2.1.0](https://github.com/apache/doris/pull/70103) in `apache/doris` (2026-11-24)
 - 🔀 PR Merged: [feat(c): expose joint partition and bucket routing](https://github.com/apache/paimon-rust/pull/1507) in `apache/paimon-rust` (2026-11-23)
 - 🐛 Issue Opened: [Feature Expose joint partition and bucket routing through Rust and C APIs](https://github.com/apache/paimon-rust/issues/1506) in `apache/paimon-rust` (2026-11-23)
-- 🔀 PR Merged: [improvement(iceberg) Make the shared FE worker pool size configurable](https://github.com/apache/doris/pull/70793) in `apache/doris` (2026-11-23)
-- 🔀 PR Merged: [core Read legacy schemas with Java-compatible defaults](https://github.com/apache/paimon-rust/pull/1388) in `apache/paimon-rust` (2026-11-20)
 - 🐛 Issue Opened: [FeaturePaimon Complete the Rust logical reader integration against paimon-rus...](https://github.com/apache/doris/issues/70797) in `apache/doris` (2026-11-20)
 - 🆕 Repo Created: [emacsos](https://github.com/suxiaogang223/emacsos) (2026-11-11)
 <!--END_SECTION:recent_activity-->
