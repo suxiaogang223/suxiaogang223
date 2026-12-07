@@ -25,13 +25,13 @@
 
 ### `**` 🕒 Recent Logs `(*Messages*)`
 <!--START_SECTION:recent_activity-->
+- 🔀 PR Merged: [feature(paimon) Support primary-key vector search](https://github.com/apache/doris/pull/70704) in `apache/doris` (2026-12-07)
 - 🔀 PR Merged: [branch-4.2: fix(be) Prepare Parquet null maps before logical conversion](https://github.com/apache/doris/pull/70438) in `apache/doris` (2026-12-04)
 - 🔀 PR Merged: [opt(parquet) Use terminal residuals to prune nested Variant paths](https://github.com/apache/doris/pull/71337) in `apache/doris` (2026-12-04)
 - 🔀 PR Merged: [feature(paimon) Support writes using paimon-rust](https://github.com/apache/doris/pull/69886) in `apache/doris` (2026-12-04)
 - 🔀 PR Merged: [branch-4.2: test(jdbc) Verify schema reload after catalog refresh](https://github.com/apache/doris/pull/71276) in `apache/doris` (2026-12-04)
 - 🔀 PR Merged: [deps(paimon) Upgrade the Docker SQL fixture to Spark 4.1 and Paimon 2.1.1](https://github.com/apache/doris/pull/70385) in `apache/doris` (2026-12-03)
 - 🔀 PR Merged: [test(regression) Remove sudo from Hive Kerberos suites](https://github.com/apache/doris/pull/71269) in `apache/doris` (2026-12-03)
-- 🔀 PR Merged: [fix(fe) Allow VARBINARY table creation in external catalogs](https://github.com/apache/doris/pull/71288) in `apache/doris` (2026-12-03)
 - 🐛 Issue Opened: [Feature Expose joint partition and bucket routing through Rust and C APIs](https://github.com/apache/paimon-rust/issues/1506) in `apache/paimon-rust` (2026-11-23)
 - 🐛 Issue Opened: [FeaturePaimon Complete the Rust logical reader integration against paimon-rus...](https://github.com/apache/doris/issues/70797) in `apache/doris` (2026-11-20)
 - 🆕 Repo Created: [emacsos](https://github.com/suxiaogang223/emacsos) (2026-11-11)
