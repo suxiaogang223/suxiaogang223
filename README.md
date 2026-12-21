@@ -25,13 +25,13 @@
 
 ### `**` 🕒 Recent Logs `(*Messages*)`
 <!--START_SECTION:recent_activity-->
+- 🔀 PR Merged: [deps(paimon) Upgrade paimon-rust to 0.6.0-rc1](https://github.com/apache/doris/pull/71999) in `apache/doris` (2026-12-21)
 - 🔀 PR Merged: [branch-4.2: test(regression) Backport portable external P2 fixtures to 4.2](https://github.com/apache/doris/pull/71617) in `apache/doris` (2026-12-09)
 - 🔀 PR Merged: [branch-4.1: fix(be) Prepare Parquet null maps before logical conversion](https://github.com/apache/doris/pull/70439) in `apache/doris` (2026-12-07)
 - 🔀 PR Merged: [branch-4.1: test(fe) Synchronize cache refresh assertions with completion](https://github.com/apache/doris/pull/71343) in `apache/doris` (2026-12-07)
 - 🔀 PR Merged: [feature(paimon) Support primary-key vector search](https://github.com/apache/doris/pull/70704) in `apache/doris` (2026-12-07)
 - 🔀 PR Merged: [branch-4.2: fix(be) Prepare Parquet null maps before logical conversion](https://github.com/apache/doris/pull/70438) in `apache/doris` (2026-12-04)
 - 🔀 PR Merged: [opt(parquet) Use terminal residuals to prune nested Variant paths](https://github.com/apache/doris/pull/71337) in `apache/doris` (2026-12-04)
-- 🔀 PR Merged: [feature(paimon) Support writes using paimon-rust](https://github.com/apache/doris/pull/69886) in `apache/doris` (2026-12-04)
 - 🐛 Issue Opened: [Feature Expose joint partition and bucket routing through Rust and C APIs](https://github.com/apache/paimon-rust/issues/1506) in `apache/paimon-rust` (2026-11-23)
 - 🐛 Issue Opened: [FeaturePaimon Complete the Rust logical reader integration against paimon-rus...](https://github.com/apache/doris/issues/70797) in `apache/doris` (2026-11-20)
 - 🆕 Repo Created: [emacsos](https://github.com/suxiaogang223/emacsos) (2026-11-11)
