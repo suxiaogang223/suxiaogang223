@@ -25,13 +25,13 @@
 
 ### `**` 🕒 Recent Logs `(*Messages*)`
 <!--START_SECTION:recent_activity-->
+- 🔀 PR Merged: [fix(hudi) Restore Hudi commit metadata reads on branch-4.2](https://github.com/apache/doris/pull/72595) in `apache/doris` (2026-12-28)
+- 🔀 PR Merged: [branch-4.2: test(regression) Use virtual-hosted requests for Huawei OBS #72546](https://github.com/apache/doris/pull/72593) in `apache/doris` (2026-12-28)
+- 🔀 PR Merged: [branch-4.2: fix(trino) Fall back on incomplete filters and preserve decimal s...](https://github.com/apache/doris/pull/72594) in `apache/doris` (2026-12-28)
 - 🔀 PR Merged: [branch-4.1: test(regression) Remove sudo from Hive Kerberos suites #71269](https://github.com/apache/doris/pull/72585) in `apache/doris` (2026-12-27)
 - 🔀 PR Merged: [branch-4.1: fix(metacache) Refresh external table lookups on a cold master #6...](https://github.com/apache/doris/pull/72589) in `apache/doris` (2026-12-27)
 - 🔀 PR Merged: [branch-4.2: fix(metacache) Refresh external table lookups on a cold master #6...](https://github.com/apache/doris/pull/72590) in `apache/doris` (2026-12-26)
 - 🔀 PR Merged: [branch-4.2: test(regression) Remove sudo from Hive Kerberos suites #71269](https://github.com/apache/doris/pull/72586) in `apache/doris` (2026-12-26)
-- 🔀 PR Merged: [branch-4.2: test(hudi) Wait for queued split cleanup before checking partitio...](https://github.com/apache/doris/pull/72550) in `apache/doris` (2026-12-26)
-- 🔀 PR Merged: [test(regression) Use virtual-hosted requests for Huawei OBS](https://github.com/apache/doris/pull/72546) in `apache/doris` (2026-12-25)
-- 🔀 PR Merged: [branch-4.2: test(regression) Backport external storage configuration and fixt...](https://github.com/apache/doris/pull/72518) in `apache/doris` (2026-12-25)
 - 🐛 Issue Opened: [Feature Expose joint partition and bucket routing through Rust and C APIs](https://github.com/apache/paimon-rust/issues/1506) in `apache/paimon-rust` (2026-11-23)
 - 🐛 Issue Opened: [FeaturePaimon Complete the Rust logical reader integration against paimon-rus...](https://github.com/apache/doris/issues/70797) in `apache/doris` (2026-11-20)
 - 🆕 Repo Created: [emacsos](https://github.com/suxiaogang223/emacsos) (2026-11-11)
