@@ -25,13 +25,13 @@
 
 ### `**` 🕒 Recent Logs `(*Messages*)`
 <!--START_SECTION:recent_activity-->
+- 🔀 PR Merged: [test(regression) Fix Paimon MinIO addressing and separate path-style tests fr...](https://github.com/apache/doris/pull/72691) in `apache/doris` (2026-12-28)
 - 🔀 PR Merged: [c Read streaming audit events from assigned Delta and Changelog splits](https://github.com/apache/paimon-rust/pull/1903) in `apache/paimon-rust` (2026-12-28)
 - 🔀 PR Merged: [c Expose table-level system reads through the Arrow C interface](https://github.com/apache/paimon-rust/pull/1902) in `apache/paimon-rust` (2026-12-28)
 - 🔀 PR Merged: [branch-4.2: test(regression) Fix COS and ES fixtures and align Hive and JDBC ...](https://github.com/apache/doris/pull/72667) in `apache/doris` (2026-12-28)
 - 🔀 PR Merged: [branch-4.1: fix(fe) Prevent invalid Trino predicate and limit pushdown (#67209)](https://github.com/apache/doris/pull/72079) in `apache/doris` (2026-12-28)
 - 🔀 PR Merged: [branch-4.2: fix(paimon) Pad CHAR values on write and restore ORC keys for DML...](https://github.com/apache/doris/pull/72676) in `apache/doris` (2026-12-28)
 - 🔀 PR Merged: [branch-4.2: fix(trino) Preserve ISO date pruning and match physical Hive proj...](https://github.com/apache/doris/pull/72663) in `apache/doris` (2026-12-28)
-- 🔀 PR Merged: [test(regression) Fix COS requests, ES port lookup and external fixture assert...](https://github.com/apache/doris/pull/72668) in `apache/doris` (2026-12-28)
 - 🐛 Issue Opened: [Feature Expose joint partition and bucket routing through Rust and C APIs](https://github.com/apache/paimon-rust/issues/1506) in `apache/paimon-rust` (2026-11-23)
 - 🐛 Issue Opened: [FeaturePaimon Complete the Rust logical reader integration against paimon-rus...](https://github.com/apache/doris/issues/70797) in `apache/doris` (2026-11-20)
 - 🆕 Repo Created: [emacsos](https://github.com/suxiaogang223/emacsos) (2026-11-11)
