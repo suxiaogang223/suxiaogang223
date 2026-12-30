@@ -25,13 +25,13 @@
 
 ### `**` 🕒 Recent Logs `(*Messages*)`
 <!--START_SECTION:recent_activity-->
+- 🔀 PR Merged: [branch-4.2: fix(hudi) Preserve the Avro version in the BE preload JAR](https://github.com/apache/doris/pull/72842) in `apache/doris` (2026-12-30)
 - 🔀 PR Merged: [test(regression) Create Paimon DLF test data on OSS-HDFS per run](https://github.com/apache/doris/pull/72782) in `apache/doris` (2026-12-30)
 - 🔀 PR Merged: [branch-4.2: test(regression) Create Paimon DLF test data on OSS-HDFS per run](https://github.com/apache/doris/pull/72783) in `apache/doris` (2026-12-30)
 - 🔀 PR Merged: [branch-4.2: test(regression) Read scanner counters and check MongoDB login er...](https://github.com/apache/doris/pull/72755) in `apache/doris` (2026-12-30)
 - 🔀 PR Merged: [core Expose operation in the snapshots system table](https://github.com/apache/paimon-rust/pull/1956) in `apache/paimon-rust` (2026-12-29)
 - 🔀 PR Merged: [corec Read streaming binlog events from assigned Delta and Changelog splits](https://github.com/apache/paimon-rust/pull/1941) in `apache/paimon-rust` (2026-12-29)
 - 🔀 PR Merged: [branch-4.2: fix(external) Forward JDBC transactions, count async cache hits a...](https://github.com/apache/doris/pull/72749) in `apache/doris` (2026-12-29)
-- 🔀 PR Merged: [branch-4.2: fix(be) Fix array_map field filters on external file scans #72446](https://github.com/apache/doris/pull/72765) in `apache/doris` (2026-12-29)
 - 🐛 Issue Opened: [Feature Expose joint partition and bucket routing through Rust and C APIs](https://github.com/apache/paimon-rust/issues/1506) in `apache/paimon-rust` (2026-11-23)
 - 🐛 Issue Opened: [FeaturePaimon Complete the Rust logical reader integration against paimon-rus...](https://github.com/apache/doris/issues/70797) in `apache/doris` (2026-11-20)
 - 🆕 Repo Created: [emacsos](https://github.com/suxiaogang223/emacsos) (2026-11-11)
